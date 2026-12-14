@@ -1,6 +1,6 @@
 # `zero-ui-render`
 
-Cross-platform 4-pipeline instanced `wgpu` GPU renderer and `cosmic-text` glyph atlas engine for `ZeroUI-rs`.
+Cross-platform 4-pipeline instanced `wgpu` GPU renderer and `cosmic-text` glyph atlas engine for `zero-ui-rs`.
 
 ## Pipelines
 
@@ -13,5 +13,5 @@ Cross-platform 4-pipeline instanced `wgpu` GPU renderer and `cosmic-text` glyph 
 
 ```toml
 [dependencies]
-zero-ui-render = { git = "https://github.com/kzxl/ZeroUI-rs.git", tag = "v0.1.0" }
+zero-ui-render = { git = "https://github.com/kzxl/zero-ui-rs.git", tag = "v0.1.0" }
 ```

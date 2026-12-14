@@ -3,7 +3,7 @@
 > **Sovereign GPU-accelerated cross-platform desktop UI framework in pure Rust (`winit` + 4-pipeline instanced `wgpu` SDF renderer + `zero-layout` Flexbox/Grid + `cosmic-text` + `zero-image`).**
 
 [![Crates](https://img.shields.io/badge/Crates-4-0284c7.svg)](Cargo.toml)
-[![Depends on](https://img.shields.io/badge/Media-ZeroMedia--rs-64748b.svg)](https://github.com/kzxl/ZeroMedia-rs)
+[![Depends on](https://img.shields.io/badge/Media-zero-media--rs-64748b.svg)](https://github.com/kzxl/zero-media-rs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -41,13 +41,13 @@ See [`crates/zero-ui/README.md`](crates/zero-ui/README.md) for the full widget A
 
 ```toml
 [dependencies]
-zero-ui = { git = "https://github.com/kzxl/ZeroUI-rs.git", tag = "v0.1.0" }
+zero-ui = { git = "https://github.com/kzxl/zero-ui-rs.git", tag = "v0.1.0" }
 ```
 
 To enable all 36+ image formats (`SVG`, `JXL`, `RAW`, `EXR`, `PSD`) instead of the slim `formats-core` default:
 
 ```toml
-zero-ui = { git = "https://github.com/kzxl/ZeroUI-rs.git", tag = "v0.1.0", features = ["formats-all"] }
+zero-ui = { git = "https://github.com/kzxl/zero-ui-rs.git", tag = "v0.1.0", features = ["formats-all"] }
 ```
 
 ---

@@ -1,6 +1,6 @@
 # `zero-ui-core`
 
-Headless retained-arena UI tree, `zero-layout` Flexbox/Grid layout engine, Living Slate `ZTheme` design tokens, 2D `CanvasPainter`, analytical hit-testing, and accessibility tree snapshot for `ZeroUI-rs`.
+Headless retained-arena UI tree, `zero-layout` Flexbox/Grid layout engine, Living Slate `ZTheme` design tokens, 2D `CanvasPainter`, analytical hit-testing, and accessibility tree snapshot for `zero-ui-rs`.
 
 ## Modules
 
@@ -14,5 +14,5 @@ Headless retained-arena UI tree, `zero-layout` Flexbox/Grid layout engine, Livin
 
 ```toml
 [dependencies]
-zero-ui-core = { git = "https://github.com/kzxl/ZeroUI-rs.git", tag = "v0.1.0" }
+zero-ui-core = { git = "https://github.com/kzxl/zero-ui-rs.git", tag = "v0.1.0" }
 ```
